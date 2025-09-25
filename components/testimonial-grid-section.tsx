@@ -1,6 +1,15 @@
 import Image from "next/image"
+import type { FC } from "react"
 
-const testimonials = [
+interface Testimonial {
+  quote: string
+  name: string
+  company: string
+  avatar: string
+  type: string
+}
+
+const testimonials: Testimonial[] = [
   {
     quote:
       "The real-time code suggestions from Pointer feel like having a senior engineer reviewing every line of code as you write. The accuracy of its recommendations has improved our overall code quality, reduced review time.",
@@ -59,7 +68,7 @@ const testimonials = [
   },
 ]
 
-const TestimonialCard = ({ quote, name, company, avatar, type }) => {
+const TestimonialCard: FC<Testimonial> = ({ quote, name, company, avatar, type }) => {
   const isLargeCard = type.startsWith("large")
   const avatarSize = isLargeCard ? 48 : 36
   const avatarBorderRadius = isLargeCard ? "rounded-[41px]" : "rounded-[30.75px]"

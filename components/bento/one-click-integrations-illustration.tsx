@@ -14,14 +14,14 @@ const OneClickIntegrationsIllustration: React.FC<OneClickIntegrationsIllustratio
     "--oci-shadow-color": "rgba(0, 0, 0, 0.12)",
     "--oci-gradient-light-gray-start": "hsl(var(--foreground) / 0.2)",
     "--oci-gradient-light-gray-end": "transparent",
-  } as React.CSSProperties
+  } as const
 
   // Helper component for rendering each logo box
   const LogoBox: React.FC<{
     logoSvg?: React.ReactNode
     isGradientBg?: boolean
   }> = ({ logoSvg, isGradientBg }) => {
-    const boxStyle: React.CSSProperties = {
+    const boxStyle: React.CSSProperties & Record<string, any> = {
       width: "60px",
       height: "60px",
       position: "relative",
@@ -200,8 +200,10 @@ const OneClickIntegrationsIllustration: React.FC<OneClickIntegrationsIllustratio
     <div
       className={`w-full h-full relative ${className}`}
       style={{
-        ...themeVars,
-      }}
+        ...Object.fromEntries(
+          Object.entries(themeVars).map(([key, value]) => [key, value])
+        ),
+      } as React.CSSProperties}
       role="img"
       aria-label="One-click integrations illustration showing a grid of connected squares"
     >
