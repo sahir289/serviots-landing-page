@@ -6,7 +6,7 @@ export default function LandingPage() {
   return (
     <div className="min-h-screen overflow-hidden pb-4 relative">
       {/* Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0040ff] via-[#41b0ff] to-white"></div>
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0040ff] via-[#41b0ff] to-white opacity-70"></div>
 
       {/* Square Pattern */}
       <div

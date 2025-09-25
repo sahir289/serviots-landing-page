@@ -272,7 +272,7 @@ export function HeroSection() {
                 width="36"
                 height="36"
                 fill="hsl(var(--foreground))"
-                fillOpacity="0.08"
+                fillOpacity="0.09"
               />
               <rect
                 x="195.711"
@@ -362,24 +362,32 @@ export function HeroSection() {
                 fill="hsl(var(--foreground))"
                 fillOpacity="0.07"
               />
+               <rect
+                x="671.711"
+                y="405"
+                width="36"
+                height="36"
+                fill="hsl(var(--foreground))"
+                fillOpacity="0.09"
+              />
             </g>
 
-            <g filter="url(#filter0_f_186_1134)">
+            {/* <g filter="url(#filter0_f_186_1134)">
               <path
                 d="M1447.45 -87.0203V-149.03H1770V1248.85H466.158V894.269C1008.11 894.269 1447.45 454.931 1447.45 -87.0203Z"
                 fill="url(#paint1_linear_186_1134)"
               />
-            </g>
+            </g> */}
 
-            <g filter="url(#filter1_f_186_1134)">
+            {/* <g filter="url(#filter1_f_186_1134)">
               <path
                 d="M1383.45 -151.02V-213.03H1706V1184.85H402.158V830.269C944.109 830.269 1383.45 390.931 1383.45 -151.02Z"
                 fill="url(#paint2_linear_186_1134)"
                 fillOpacity="0.69"
               />
-            </g>
+            </g> */}
 
-            <g
+            {/* <g
               style={{ mixBlendMode: "lighten" }}
               filter="url(#filter2_f_186_1134)"
             >
@@ -387,10 +395,10 @@ export function HeroSection() {
                 d="M1567.45 -231.02V-293.03H1890V1104.85H586.158V750.269C1128.11 750.269 1567.45 310.931 1567.45 -231.02Z"
                 fill="url(#paint3_linear_186_1134)"
               />
-            </g>
+            </g> */}
 
-            <g
-              style={{ mixBlendMode: "overlay" }}
+            {/* <g
+              style={{ mixBlendMode: "" }}
               filter="url(#filter3_f_186_1134)"
             >
               <path
@@ -398,7 +406,7 @@ export function HeroSection() {
                 fill="url(#paint4_radial_186_1134)"
                 fillOpacity="0.64"
               />
-            </g>
+            </g> */}
           </g>
 
           <rect
@@ -573,7 +581,7 @@ export function HeroSection() {
       </div>
 
       <div className="relative z-10 space-y-4 md:space-y-5 lg:space-y-6 mb-6 md:mb-7 lg:mb-9 max-w-md md:max-w-[500px] lg:max-w-[588px] mt-16 md:mt-[120px] lg:mt-[160px] px-4">
-        <h1 className="text-foreground text-3xl md:text-6xl lg:text-4xl leading-tight">
+        <h1 className="text-foreground text-3xl md:text-6xl lg:text-4xl leading-tight tracking-wider">
           <span className="font-semibold">
             Healthcare Software Services Powered by AI
           </span>{" "}

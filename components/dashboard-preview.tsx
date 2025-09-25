@@ -1,7 +1,7 @@
 export function DashboardPreview() {
   return (
     <div className="w-[calc(100vw-32px)] md:w-[1160px]">
-      <div className="relative bg-gradient-to-br from-sky-200/15 via-sky-100/10 to-sky-300/12 backdrop-blur-xl border border-white/10 rounded-2xl p-8 md:p-12 shadow-2xl">
+      <div className="relative bg-gradient-to-br from-sky-200/15 via-sky-100/10 to-sky-300/12 backdrop-blur-xl border border-white/10 rounded-2xl p-8 md:p-12 shadow-md">
         {/* Glass effect overlay */}
         <div className="absolute inset-0 rounded-2xl"></div>
 
